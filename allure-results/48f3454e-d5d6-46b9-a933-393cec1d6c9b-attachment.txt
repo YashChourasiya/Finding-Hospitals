@@ -1,0 +1,10 @@
+Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Whitefield | open24=true | parking=true | rating=4 | https://www.practo.com/bangalore/hospital/columbia-asia-hospital1-whitefield?referrer=hospital_listing
+Manipal Hospitals, Yeshwanthpur | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/manipal-hospital-yeshwanthpur?referrer=hospital_listing
+Koshys Hospital, Ramamurthy Nagar | open24=true | parking=true | rating=4 | https://www.practo.com/bangalore/hospital/koshys-hospital-ramamurthy-nagar-2-1?referrer=hospital_listing
+Motherhood Hospital, Indiranagar | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/motherhood-hospital-indiranagar?referrer=hospital_listing
+Motherhood Hospital, Whitefield | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/motherhood-hospital-whitefield-3?referrer=hospital_listing
+Apollo Cradle & Children’s Hospital, Whitefield | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/apollo-cradle-4-marathahalli?referrer=hospital_listing
+Manipal Hospital, Hebbal | open24=true | parking=true | rating=0 | https://www.practo.com/bangalore/hospital/columbia-asia-hospital-hebbala-hebbal?referrer=hospital_listing
+Manipal Hospital, Jayanagar 9 Block | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/dr-malathi-manipal-hospital-jayanagar?referrer=hospital_listing
+Cloudnine Hospital - Old Airport Road, Old Airport Road | open24=true | parking=true | rating=4.5 | https://www.practo.com/bangalore/hospital/cloudnine-hospital-old-airport-road?referrer=hospital_listing
+Sagar Hospitals, Banashankari | open24=false | parking=true | rating=4 | https://www.practo.com/bangalore/hospital/sagar-hospitals-banashankari?referrer=hospital_listing

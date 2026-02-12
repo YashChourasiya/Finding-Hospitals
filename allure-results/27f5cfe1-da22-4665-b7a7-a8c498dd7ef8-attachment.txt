@@ -1,0 +1,24 @@
+-----------------------------------------------
+Hospitals (Bangalore) - Open 24/7 + Parking + rating > 3.5
+1. Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Whitefield
+2. Manipal Hospitals, Yeshwanthpur
+3. Koshys Hospital, Ramamurthy Nagar
+4. Motherhood Hospital, Indiranagar
+5. Motherhood Hospital, Whitefield
+6. Apollo Cradle & Children’s Hospital, Whitefield
+7. Manipal Hospital, Jayanagar 9 Block
+8. Cloudnine Hospital - Old Airport Road, Old Airport Road
+-----------------------------------------------
+┌─────────┬───┬───────────────────────────────────────────────────────────────────────────────┐
+│ (index) │ # │ name                                                                          │
+├─────────┼───┼───────────────────────────────────────────────────────────────────────────────┤
+│ 0       │ 1 │ 'Manipal Hospital Varthur Road (formerly Columbia Asia Hospital), Whitefield' │
+│ 1       │ 2 │ 'Manipal Hospitals, Yeshwanthpur'                                             │
+│ 2       │ 3 │ 'Koshys Hospital, Ramamurthy Nagar'                                           │
+│ 3       │ 4 │ 'Motherhood Hospital, Indiranagar'                                            │
+│ 4       │ 5 │ 'Motherhood Hospital, Whitefield'                                             │
+│ 5       │ 6 │ 'Apollo Cradle & Children’s Hospital, Whitefield'                             │
+│ 6       │ 7 │ 'Manipal Hospital, Jayanagar 9 Block'                                         │
+│ 7       │ 8 │ 'Cloudnine Hospital - Old Airport Road, Old Airport Road'                     │
+└─────────┴───┴───────────────────────────────────────────────────────────────────────────────┘
+See detailed booleans in attachment: debug-checks.txt

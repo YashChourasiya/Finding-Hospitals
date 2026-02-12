@@ -1,0 +1,23 @@
+{
+  "name": "hackathon_practo_vibhavari",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "npx playwright install --with-deps",
+    "test": "playwright test --reporter=list,html,allure-playwright",
+    "test:headed": "playwright test --headed",
+    "test:grep": "playwright test --grep @find-doctors",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate ./allure-results --clean && allure open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "allure-playwright": "^3.4.5"
+  }
+}

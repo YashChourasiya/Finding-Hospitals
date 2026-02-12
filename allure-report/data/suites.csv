@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3310","Search Orthopedist in chennai","Chromium","2026-02-11","failed","2026-02-11","@find-doctors E2E: Find Doctors flow","find-doctors.spec.ts","",""
+"","6180","Search Dermatologist in chennai","Chromium","2026-02-11","failed","2026-02-11","@find-doctors E2E: Find Doctors flow","find-doctors.spec.ts","",""
+"","4987","Search Pediatrician in chennai","Chromium","2026-02-11","failed","2026-02-11","@find-doctors E2E: Find Doctors flow","find-doctors.spec.ts","",""
+"","34001","@hospitals Bangalore: Open 24/7 + Parking + rating>3.5 (display names)","Chromium","2026-02-11","passed","2026-02-11","","hospitals-24x7-parking.spec.ts","",""
