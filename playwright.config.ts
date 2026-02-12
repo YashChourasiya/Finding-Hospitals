@@ -6,7 +6,9 @@ export default defineConfig({
   timeout: 60_000,
   expect: { timeout: 10_000 },
   retries: 1,
-  reporter: [['list'],['allure-playwright'], ['html', { open: 'never' }]],
+  reporter: [['list'],
+             ['allure-playwright', { outputFolder: 'allure-results' }], 
+             ['html']],
   use: {
     baseURL: 'https://www.practo.com',
     headless: true,
