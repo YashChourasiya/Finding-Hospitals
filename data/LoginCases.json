@@ -1,0 +1,26 @@
+[
+    {
+        "testCase": "Login with valid credentials",
+        "username": "env.LOGIN_USERNAME",
+        "password": "env.LOGIN_PASSWORD",
+        "expectedResult": "User should be able to login successfully"
+    },
+    {
+        "testCase": "Login with valid phone number, invalid password",
+        "username": "env.LOGIN_USERNAME",
+        "password": "Yash@1234",
+        "expectedResult": "User should see an error message for invalid password"
+    },
+    {
+        "testCase": "Login with invalid phone number, valid password",
+        "username": "9878423418",
+        "password": "env.LOGIN_PASSWORD",
+        "expectedResult": "User should see an error message for invalid phone number"
+    },
+    {
+        "testCase": "Login with invalid phone number, invalid password",
+        "username": "9878423418",
+        "password": "Yash@1234",
+        "expectedResult": "User should see an error message for invalid credentials"
+    }
+]
